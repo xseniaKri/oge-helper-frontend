@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rulers App</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Optional: ваш кастомный CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="p-4">
+
+<div class="container">
+    <h1 class="mb-4">Rulers</h1>
+
+    <!-- Форма создания нового правителя -->
+    <div class="mb-4">
+        <input type="text" id="name" class="form-control mb-2" placeholder="Name">
+        <input type="text" id="years_of_reign" class="form-control mb-2" placeholder="Years of reign">
+        <button id="create-btn" class="btn btn-primary">Create Ruler</button>
+    </div>
+
+    <!-- Список правителей -->
+    <h2 class="mb-3">All Rulers</h2>
+    <ul id="rulers-list" class="list-group"></ul>
+</div>
+
+<!-- Bootstrap 5 JS bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Подключаем отдельный JS -->
+<script src="main.js"></script>
+</body>
+</html>
